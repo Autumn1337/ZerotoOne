@@ -1,0 +1,56 @@
+# Python and packaging
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Test, lint, and coverage caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# OS and editor artifacts
+.DS_Store
+~$*
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Trained artifacts, checkpoints, logs, and datasets (rooted so src/zerotoone/data/ is tracked)
+/artifacts/
+/checkpoints/
+/runs/
+/data/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.npy
+*.npz
+*.jsonl.gz
+
+# Local study slides, slide tooling, and non-code reference notes
+/slides/
+/scripts/slide_kit.py
+/scripts/export_slides.py
+/doc/pretrain-index/
+/doc/raw/
+/doc/01_microgpt_blood.md
+/doc/02_openfrontier_10k.md
+/doc/03_cornell_post_training_2026.md
+/doc/04_pretrain_index_guide.md
+/doc/05_inspiration_notes.md
+/doc/README.md
+/doc/ROADMAP.md
+/doc/ARCHITECTURE.md
+
+# Author's private notes and local personal manifesto
+/notes/
+/我决定从0开始训练一个大模型*.md

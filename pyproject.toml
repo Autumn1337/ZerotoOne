@@ -1,0 +1,76 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "zerotoone"
+version = "0.1.0"
+description = "ZerotoOne: From-scratch modern (2026-standard) lightweight LLM foundation (CS336-style zero-black-box educational & engineering implementation)"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    { name = "KhalilGao" },
+]
+keywords = ["llm", "transformer", "bpe", "tokenizer", "pretraining", "pytorch", "cs336"]
+
+# Keep base dependencies empty (Python standard library only):
+# ensures Module 1 educational track (pure-Python Byte-Level BPE) and core tooling work out of the box on Python 3.12+.
+dependencies = []
+
+[project.optional-dependencies]
+# Module 1 production track: fast Rust tokenizer + full Unicode property regex (\p{L} / \p{N})
+# Note: tokenizers 1.0 temporarily removed the built-in trainers module; pin <1.0.0 to keep multithreaded Rust BpeTrainer.
+# The generated standard tokenizer.json is 100% forward-compatible with tokenizers 1.0 / transformers / vLLM.
+tokenizer = [
+    "tokenizers>=0.20.0,<1.0.0",
+    "regex>=2024.9.11",
+]
+# Modules 2-6: modeling, kernels, data pipeline, distributed training, and inference/evaluation
+# Note: triton provides official wheels only on Linux CUDA (RTX 4080 / 2x A800);
+# the platform marker ensures `uv sync --extra train` also resolves cleanly on macOS (M5).
+train = [
+    "torch>=2.5",
+    "numpy>=2.0",
+    "datasets>=3.0",
+    "triton>=3.0; sys_platform == 'linux'",
+]
+# Development: automated unit tests and static linting/formatting
+dev = [
+    "pytest>=8.3",
+    "ruff>=0.8",
+]
+# Slide export: render Colloquium-CN HTML decks to 2x high-fidelity 16:9 .pptx
+slides = [
+    "python-pptx>=1.0.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/zerotoone"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = ["-ra", "--strict-markers"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+src = ["src", "tests", "scripts"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle syntax/style errors
+    "F",   # pyflakes unused variables/imports and undefined names
+    "I",   # isort import sorting
+    "UP",  # pyupgrade modern Python 3.12+ syntax
+    "B",   # flake8-bugbear common subtle bugs
+    "SIM", # flake8-simplify redundant logic simplification
+]
+ignore = [
+    "E501", # comments and formula notes occasionally exceed line length; rely on formatter for code width
+]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+docstring-code-format = true
