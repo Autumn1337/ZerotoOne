@@ -1,0 +1,268 @@
+{
+  "hardware_baselines": {
+    "a800_2x_nv8": {
+      "gpu": "2x NVIDIA A800-SXM4-80GB NV8",
+      "arch": "sm_80",
+      "total_hbm_gb": 160,
+      "bf16_peak_tflops_per_gpu": 312.0,
+      "seq_len": 4096,
+      "precision": "BF16 compute + FP32 master/optimizer state"
+    },
+    "rtx4080_laptop": {
+      "gpu": "NVIDIA RTX 4080 Laptop GPU",
+      "arch": "sm_89",
+      "vram_gb": 12,
+      "smem_kib_per_sm": 99,
+      "precision": "BF16"
+    }
+  },
+  "training_ladder_2xa800_nv8": [
+    {
+      "preset": "dense_1.58b",
+      "parallel": "DDP",
+      "optimizer": "AdamW",
+      "compile": false,
+      "op_sac": false,
+      "global_batch_tokens": 65536,
+      "tok_per_s": 20641,
+      "tflops_per_gpu": 107.3,
+      "mfu_pct": 34.40,
+      "opt_pct": 0.91,
+      "peak_vram_gib": 63.14
+    },
+    {
+      "preset": "dense_1.58b",
+      "parallel": "DDP",
+      "optimizer": "Hybrid Muon",
+      "compile": false,
+      "op_sac": false,
+      "global_batch_tokens": 65536,
+      "tok_per_s": 17950,
+      "tflops_per_gpu": 93.3,
+      "mfu_pct": 29.92,
+      "opt_pct": 13.58,
+      "peak_vram_gib": 57.77
+    },
+    {
+      "preset": "dense_1.58b",
+      "parallel": "DDP",
+      "optimizer": "Hybrid Muon",
+      "compile": true,
+      "op_sac": false,
+      "global_batch_tokens": 65536,
+      "tok_per_s": 24314,
+      "tflops_per_gpu": 126.4,
+      "mfu_pct": 40.52,
+      "opt_pct": 18.37,
+      "peak_vram_gib": 45.17
+    },
+    {
+      "preset": "dense_1.58b",
+      "parallel": "DDP",
+      "optimizer": "Hybrid Muon",
+      "compile": true,
+      "op_sac": true,
+      "global_batch_tokens": 65536,
+      "tok_per_s": 23466,
+      "tflops_per_gpu": 122.0,
+      "mfu_pct": 39.11,
+      "opt_pct": 17.77,
+      "peak_vram_gib": 35.46
+    },
+    {
+      "preset": "dense_1.58b",
+      "parallel": "DDP",
+      "optimizer": "Hybrid Muon",
+      "compile": true,
+      "op_sac": false,
+      "global_batch_tokens": 262144,
+      "tok_per_s": 28595,
+      "tflops_per_gpu": 148.7,
+      "mfu_pct": 47.66,
+      "opt_pct": 5.42,
+      "peak_vram_gib": 45.17
+    },
+    {
+      "preset": "moe_5.14b_a0.91b",
+      "parallel": "FSDP2",
+      "moe_backend": "padded_bmm",
+      "reshard_after_backward": true,
+      "optimizer": "Hybrid Muon",
+      "compile": false,
+      "op_sac": false,
+      "global_batch_tokens": 65536,
+      "tok_per_s": 3630,
+      "tflops_per_gpu": 11.2,
+      "mfu_pct": 3.58,
+      "opt_pct": 3.01,
+      "peak_vram_gib": 58.83
+    },
+    {
+      "preset": "moe_5.14b_a0.91b",
+      "parallel": "FSDP2",
+      "moe_backend": "triton_grouped_mm",
+      "reshard_after_backward": true,
+      "optimizer": "Hybrid Muon",
+      "compile": false,
+      "op_sac": false,
+      "global_batch_tokens": 65536,
+      "tok_per_s": 5600,
+      "tflops_per_gpu": 17.2,
+      "mfu_pct": 5.52,
+      "opt_pct": 4.54,
+      "peak_vram_gib": 50.33
+    },
+    {
+      "preset": "moe_5.14b_a0.91b",
+      "parallel": "FSDP2",
+      "moe_backend": "triton_grouped_mm",
+      "reshard_after_backward": false,
+      "optimizer": "Hybrid Muon",
+      "compile": false,
+      "op_sac": false,
+      "global_batch_tokens": 65536,
+      "tok_per_s": 15440,
+      "tflops_per_gpu": 47.5,
+      "mfu_pct": 15.23,
+      "opt_pct": 12.58,
+      "peak_vram_gib": 50.15
+    },
+    {
+      "preset": "moe_5.14b_a0.91b",
+      "parallel": "FSDP2",
+      "moe_backend": "triton_grouped_mm",
+      "reshard_after_backward": false,
+      "optimizer": "Hybrid Muon",
+      "compile": true,
+      "op_sac": false,
+      "global_batch_tokens": 65536,
+      "tok_per_s": 20743,
+      "tflops_per_gpu": 63.8,
+      "mfu_pct": 20.46,
+      "opt_pct": 17.25,
+      "peak_vram_gib": 50.01
+    },
+    {
+      "preset": "moe_5.14b_a0.91b",
+      "parallel": "FSDP2",
+      "moe_backend": "triton_grouped_mm",
+      "reshard_after_backward": false,
+      "optimizer": "Hybrid Muon",
+      "compile": true,
+      "op_sac": true,
+      "global_batch_tokens": 65536,
+      "tok_per_s": 22510,
+      "tflops_per_gpu": 69.3,
+      "mfu_pct": 22.21,
+      "opt_pct": 18.45,
+      "peak_vram_gib": 59.84
+    },
+    {
+      "preset": "moe_5.14b_a0.91b",
+      "parallel": "FSDP2",
+      "moe_backend": "triton_grouped_mm",
+      "reshard_after_backward": false,
+      "optimizer": "Hybrid Muon",
+      "compile": true,
+      "op_sac": false,
+      "global_batch_tokens": 262144,
+      "tok_per_s": 25291,
+      "tflops_per_gpu": 77.8,
+      "mfu_pct": 24.95,
+      "opt_pct": 5.26,
+      "peak_vram_gib": 50.00
+    }
+  ],
+  "kernel_benchmarks": {
+    "triton_grouped_mm": {
+      "code": "src/zerotoone/kernels/triton_ops/grouped_mm.py",
+      "sm80_a800": {
+        "tile": "BM=64, BN=128, BK=64",
+        "num_stages": 3,
+        "num_warps": 8,
+        "tflops_range": [108.7, 128.9],
+        "speedup_vs_ref": 40.5
+      },
+      "sm89_rtx4080_laptop": {
+        "tile": "BM=64, BN=64, BK=64",
+        "num_stages": 2,
+        "num_warps": 4,
+        "tflops_range": [31.1, 35.7],
+        "speedup_vs_ref_range": [41.9, 47.2]
+      }
+    },
+    "triton_moe_dispatch_combine": {
+      "code": "src/zerotoone/kernels/triton_ops/moe_permute.py",
+      "max_abs_diff_vs_ref": 0.0,
+      "cuda_stream_synchronize_calls": 0,
+      "sm80_a800": {
+        "bandwidth_gb_s": 409.0,
+        "speedup_vs_ref": 4.65
+      },
+      "sm89_rtx4080_laptop": {
+        "bandwidth_gb_s": 272.0,
+        "speedup_vs_ref": 7.8
+      }
+    }
+  },
+  "consumer_gpu_rtx4080_laptop": {
+    "preset": "ablation_150m",
+    "cuda_triton_tests_passed": "108/108",
+    "runs": [
+      {
+        "optimizer": "Hybrid Muon",
+        "compile": true,
+        "op_sac": false,
+        "tok_per_s": 33400,
+        "peak_vram_gib": 5.92
+      },
+      {
+        "optimizer": "Hybrid Muon",
+        "compile": true,
+        "op_sac": true,
+        "tok_per_s": 32574,
+        "peak_vram_gib": 4.40
+      }
+    ]
+  },
+  "profiler_regression_deltas": [
+    {
+      "issue": "wrapper_nesting_order",
+      "code": "src/zerotoone/train/activation.py",
+      "preset": "dense_1.58b",
+      "before_mfu_pct": 10.70,
+      "after_mfu_pct": 39.11,
+      "speedup": 3.65,
+      "fix": "FSDP2 -> Regional Compile -> Op-SAC -> Block"
+    },
+    {
+      "issue": "dynamo_recompile_limit_8",
+      "code": "src/zerotoone/train/activation.py",
+      "layers": 32,
+      "compiled_graphs_after": 2,
+      "state_dict_key_changes": 0,
+      "fix": "Bind shared _ckpt_forward via types.MethodType calling type(self).forward"
+    },
+    {
+      "issue": "autograd_function_graph_breaks",
+      "code": "src/zerotoone/kernels/triton_ops/grouped_mm.py",
+      "preset": "moe_5.14b_a0.91b",
+      "before_tok_per_s": 6255,
+      "after_tok_per_s": 22510,
+      "speedup": 3.60,
+      "vram_saved_gib": 9.0,
+      "fix": "Register kernels with @torch.library.custom_op + register_fake + register_autograd"
+    },
+    {
+      "issue": "muon_fsdp2_memory_to_comm_trade",
+      "code": "src/zerotoone/optim/distributed.py",
+      "preset": "moe_5.14b_a0.91b",
+      "adamw_state_gib": 86.12,
+      "hybrid_muon_state_gib": 57.80,
+      "state_saved_gib": 28.32,
+      "reshard_true_tok_per_s": 5600,
+      "reshard_false_tok_per_s": 15440,
+      "speedup": 2.76
+    }
+  ]
+}

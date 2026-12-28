@@ -1,0 +1,59 @@
+{
+  "config": {
+    "vocab_size": 65536,
+    "aligned_vocab_size": 65536,
+    "min_frequency": 2,
+    "pad_to_multiple": 128,
+    "special_tokens": [
+      "<|bos|>",
+      "<|eos|>",
+      "<|pad|>",
+      "<|im_start|>",
+      "<|im_end|>",
+      "<|think|>",
+      "</think>",
+      "<|tool_call|>",
+      "</tool_call>",
+      "<|tool_response|>",
+      "</tool_response>",
+      "<|fim_prefix|>",
+      "<|fim_middle|>",
+      "<|fim_suffix|>"
+    ],
+    "extra_reserved_special_tokens": 0,
+    "pattern": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|[^\\r\\n\\p{L}\\p{N}]?\\p{L}+|\\p{N}| ?[^\\s\\p{L}\\p{N}]+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+",
+    "stdlib_pattern": "(?i:'s|'t|'re|'ve|'m|'ll|'d)|(?:(?![\\r\\n])[\\W_])?[^\\W\\d_]+|\\d| ?(?:[^\\s\\w]|_)+[\\r\\n]*|\\s*[\\r\\n]+|\\s+(?!\\S)|\\s+",
+    "byte_vocab_size": 256
+  },
+  "actual_vocab_size": 65536,
+  "special_tokens": {
+    "<|bos|>": 0,
+    "<|eos|>": 1,
+    "<|pad|>": 2,
+    "<|im_start|>": 3,
+    "<|im_end|>": 4,
+    "<|think|>": 5,
+    "</think>": 6,
+    "<|tool_call|>": 7,
+    "</tool_call>": 8,
+    "<|tool_response|>": 9,
+    "</tool_response>": 10,
+    "<|fim_prefix|>": 11,
+    "<|fim_middle|>": 12,
+    "<|fim_suffix|>": 13
+  },
+  "provenance": {
+    "hf_tokenizers_version": "0.22.2",
+    "input_file_count": 4,
+    "input_files": [
+      "/cs/zerotoone/data/tokenizer_corpus_1.6gb/code.jsonl",
+      "/cs/zerotoone/data/tokenizer_corpus_1.6gb/en.jsonl",
+      "/cs/zerotoone/data/tokenizer_corpus_1.6gb/math.jsonl",
+      "/cs/zerotoone/data/tokenizer_corpus_1.6gb/zh.jsonl"
+    ],
+    "streamed_docs": 439322,
+    "streamed_utf8_bytes": 1599993362,
+    "train_elapsed_seconds": 564.3118,
+    "golden_sha256": "f55ef700488a58cb324fa041d26c15a8acd392cb36f9f8a5efbc3754cbab86ab"
+  }
+}

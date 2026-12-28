@@ -1,0 +1,936 @@
+[
+  {
+    "run": "dense_1.58b",
+    "steps": 2525,
+    "skipped": 0,
+    "valid_tokens": 1322284798,
+    "mean_tps": 122828.92562990433,
+    "billion_tokens_per_day": 10.612419174423735,
+    "mean_mfu": 0.49156315782644266,
+    "mfu_pct": 49.15631578264426,
+    "mean_opt": 0.023551323467109433,
+    "opt_pct": 2.3551323467109433,
+    "peak_vram_gib": 46.2020468711853,
+    "world_size": 8,
+    "wall_hours": 2.9954053461681016,
+    "gpu_hours": 23.963242769344813,
+    "hours_estimated": true,
+    "checkpoints": [
+      {
+        "checkpoint_step": 500,
+        "files": [],
+        "val_overall": 1.2854605310594167,
+        "val_domains": {
+          "code": 1.5128307107301404,
+          "en": 1.1612107497514146,
+          "math": 1.0790339008758876,
+          "synth": 0.9679241975255616,
+          "zh": 1.729010723946754
+        },
+        "ext": {},
+        "niah_native": {},
+        "niah_yarn8k": {},
+        "niah_yarn16k": {}
+      },
+      {
+        "checkpoint_step": 1000,
+        "files": [],
+        "val_overall": 1.1733624388974593,
+        "val_domains": {
+          "code": 1.3602398852193245,
+          "en": 1.0515841081593909,
+          "math": 0.9469070540027256,
+          "synth": 0.857457829400641,
+          "zh": 1.6609306170699494
+        },
+        "ext": {},
+        "niah_native": {},
+        "niah_yarn8k": {},
+        "niah_yarn16k": {}
+      },
+      {
+        "checkpoint_step": 1500,
+        "files": [],
+        "val_overall": 1.1031631156726343,
+        "val_domains": {
+          "code": 1.0899387741459812,
+          "en": 1.004438138293439,
+          "math": 0.9679436137582567,
+          "synth": 0.8192034401949085,
+          "zh": 1.6257588004419723
+        },
+        "ext": {},
+        "niah_native": {},
+        "niah_yarn8k": {},
+        "niah_yarn16k": {}
+      },
+      {
+        "checkpoint_step": 2000,
+        "files": [],
+        "val_overall": 1.0266366127142703,
+        "val_domains": {
+          "code": 1.0457548619219177,
+          "en": 0.9951600816130776,
+          "math": 0.9529945357235537,
+          "synth": 0.8295289395213675,
+          "zh": 1.313770820350844
+        },
+        "ext": {},
+        "niah_native": {},
+        "niah_yarn8k": {},
+        "niah_yarn16k": {}
+      },
+      {
+        "checkpoint_step": 2500,
+        "files": [],
+        "val_overall": 0.9787787263640416,
+        "val_domains": {
+          "code": 1.032947926767389,
+          "en": 0.9493546010730181,
+          "math": 0.9084636154755674,
+          "synth": 0.7821129306193125,
+          "zh": 1.2323154555171771
+        },
+        "ext": {},
+        "niah_native": {},
+        "niah_yarn8k": {},
+        "niah_yarn16k": {}
+      },
+      {
+        "checkpoint_step": 2540,
+        "files": [
+          "eval_external_and_val.json",
+          "eval_native_4k.json",
+          "eval_yarn_16k.json",
+          "eval_yarn_8k.json"
+        ],
+        "val_overall": 0.9331602501482179,
+        "val_domains": {
+          "code": 0.7127755020278004,
+          "en": 0.9053554142353863,
+          "math": 0.8431272137552149,
+          "synth": 0.8907861716601857,
+          "zh": 1.2526437820769982
+        },
+        "ext": {
+          "arc_challenge": {
+            "acc_raw": 0.205,
+            "acc_norm": 0.23666666666666666,
+            "gold_bpb": 1.4214676717466812,
+            "margin_bits": -6.4051588458710595,
+            "n": 600
+          },
+          "arc_easy": {
+            "acc_raw": 0.4964912280701754,
+            "acc_norm": 0.4017543859649123,
+            "gold_bpb": 1.3932184058187993,
+            "margin_bits": -0.8233686572115176,
+            "n": 570
+          },
+          "ceval_zh": {
+            "acc_raw": 0.24479166666666666,
+            "acc_norm": 0.2760416666666667,
+            "gold_bpb": 2.8567133242683416,
+            "margin_bits": -11.978379531407475,
+            "n": 192
+          },
+          "hellaswag": {
+            "acc_raw": 0.34,
+            "acc_norm": 0.4083333333333333,
+            "gold_bpb": 1.1000090741575197,
+            "margin_bits": -13.82236994514536,
+            "n": 600
+          },
+          "mmlu_val": {
+            "acc_raw": 0.27,
+            "acc_norm": 0.285,
+            "gold_bpb": 1.7153438892846453,
+            "margin_bits": -7.959346709943747,
+            "n": 600
+          },
+          "sciq": {
+            "acc_raw": 0.5433333333333333,
+            "acc_norm": 0.47,
+            "gold_bpb": 1.6498653807694388,
+            "margin_bits": -0.0023820697833466177,
+            "n": 600
+          }
+        },
+        "niah_native": {
+          "1024": {
+            "needle_bpb": 0.15276917619866529,
+            "exact_match": 1.0
+          },
+          "2048": {
+            "needle_bpb": 0.16174640400059506,
+            "exact_match": 1.0
+          },
+          "4096": {
+            "needle_bpb": 0.2161247527955398,
+            "exact_match": 1.0
+          }
+        },
+        "niah_yarn8k": {
+          "4096": {
+            "needle_bpb": 0.23436874979125943,
+            "exact_match": 1.0
+          },
+          "8192": {
+            "needle_bpb": 0.22485891178425013,
+            "exact_match": 1.0
+          }
+        },
+        "niah_yarn16k": {
+          "8192": {
+            "needle_bpb": 0.23764176308533957,
+            "exact_match": 1.0
+          },
+          "16384": {
+            "needle_bpb": 0.2059642872220514,
+            "exact_match": 1.0
+          }
+        },
+        "ext_macro_raw": 0.34993603801169587,
+        "ext_macro_norm": 0.34629934210526314,
+        "ext_macro_gold_bpb": 1.6894362910075709,
+        "ext_macro_margin": -6.831834293227085
+      }
+    ],
+    "rtx4080": {
+      "source": "model_config",
+      "total_params": 1578248192,
+      "active_params": 1578248192,
+      "capacity_gib": 12,
+      "w4a16_gib": 0.91866135597229,
+      "kv_32k_gib": 0.54705810546875,
+      "total_32k_gib": 1.46571946144104,
+      "free_32k_gib": 10.53428053855896,
+      "kv_128k_gib": 2.04705810546875,
+      "total_128k_gib": 2.96571946144104,
+      "free_128k_gib": 9.03428053855896
+    }
+  },
+  {
+    "run": "moe_4.99b_a0.91b",
+    "steps": 2625,
+    "skipped": 0,
+    "valid_tokens": 1374637728,
+    "mean_tps": 128940.1870830167,
+    "billion_tokens_per_day": 11.140432163972642,
+    "mean_mfu": 0.30166532211971486,
+    "mfu_pct": 30.166532211971486,
+    "mean_opt": 0.044094429755896794,
+    "opt_pct": 4.40944297558968,
+    "peak_vram_gib": 55.00603771209717,
+    "world_size": 8,
+    "wall_hours": 2.965982871168914,
+    "gpu_hours": 23.72786296935131,
+    "hours_estimated": true,
+    "checkpoints": [
+      {
+        "checkpoint_step": 500,
+        "files": [],
+        "val_overall": 1.2571470144325634,
+        "val_domains": {
+          "code": 1.475174754096499,
+          "en": 1.1414007444157415,
+          "math": 1.047018061942151,
+          "synth": 0.9461925417770944,
+          "zh": 1.6954397849314726
+        },
+        "ext": {},
+        "niah_native": {},
+        "niah_yarn8k": {},
+        "niah_yarn16k": {}
+      },
+      {
+        "checkpoint_step": 1000,
+        "files": [],
+        "val_overall": 1.1576869756305426,
+        "val_domains": {
+          "code": 1.3456228073068712,
+          "en": 1.0383852332093682,
+          "math": 0.9293698335528864,
+          "synth": 0.8450204249681452,
+          "zh": 1.6398098435239394
+        },
+        "ext": {},
+        "niah_native": {},
+        "niah_yarn8k": {},
+        "niah_yarn16k": {}
+      },
+      {
+        "checkpoint_step": 1500,
+        "files": [],
+        "val_overall": 1.0885142692069203,
+        "val_domains": {
+          "code": 1.080745476353612,
+          "en": 0.9914421120189674,
+          "math": 0.9502288080692131,
+          "synth": 0.807026216379102,
+          "zh": 1.6046700050860738
+        },
+        "ext": {},
+        "niah_native": {},
+        "niah_yarn8k": {},
+        "niah_yarn16k": {}
+      },
+      {
+        "checkpoint_step": 2000,
+        "files": [],
+        "val_overall": 1.0131577025712728,
+        "val_domains": {
+          "code": 1.0350048129573033,
+          "en": 0.9812767145602275,
+          "math": 0.9361275000582743,
+          "synth": 0.815356389151145,
+          "zh": 1.3018268091798217
+        },
+        "ext": {},
+        "niah_native": {},
+        "niah_yarn8k": {},
+        "niah_yarn16k": {}
+      },
+      {
+        "checkpoint_step": 2500,
+        "files": [],
+        "val_overall": 0.9675770689382903,
+        "val_domains": {
+          "code": 1.0302766241521983,
+          "en": 0.937327059700779,
+          "math": 0.8958604832287727,
+          "synth": 0.7700801441770028,
+          "zh": 1.2169805705132595
+        },
+        "ext": {},
+        "niah_native": {},
+        "niah_yarn8k": {},
+        "niah_yarn16k": {}
+      },
+      {
+        "checkpoint_step": 2640,
+        "files": [
+          "eval_external_and_val.json",
+          "eval_native_4k.json",
+          "eval_yarn_16k.json",
+          "eval_yarn_8k.json"
+        ],
+        "val_overall": 0.9164944502125734,
+        "val_domains": {
+          "code": 0.7080014418515076,
+          "en": 0.8891072172554909,
+          "math": 0.8257445509753807,
+          "synth": 0.8722576036194639,
+          "zh": 1.2279675793284275
+        },
+        "ext": {
+          "arc_challenge": {
+            "acc_raw": 0.195,
+            "acc_norm": 0.25,
+            "gold_bpb": 1.399842416832641,
+            "margin_bits": -6.532073547411412,
+            "n": 600
+          },
+          "arc_easy": {
+            "acc_raw": 0.5070175438596491,
+            "acc_norm": 0.4192982456140351,
+            "gold_bpb": 1.3664601829884448,
+            "margin_bits": -0.793443051996263,
+            "n": 570
+          },
+          "ceval_zh": {
+            "acc_raw": 0.22395833333333334,
+            "acc_norm": 0.2708333333333333,
+            "gold_bpb": 2.6434502542751726,
+            "margin_bits": -11.152647377497955,
+            "n": 192
+          },
+          "hellaswag": {
+            "acc_raw": 0.3466666666666667,
+            "acc_norm": 0.39666666666666667,
+            "gold_bpb": 1.0753539088938002,
+            "margin_bits": -13.16613271162073,
+            "n": 600
+          },
+          "mmlu_val": {
+            "acc_raw": 0.26166666666666666,
+            "acc_norm": 0.27166666666666667,
+            "gold_bpb": 1.6336382093473285,
+            "margin_bits": -7.9127539796370066,
+            "n": 600
+          },
+          "sciq": {
+            "acc_raw": 0.5783333333333334,
+            "acc_norm": 0.5,
+            "gold_bpb": 1.6268056898367762,
+            "margin_bits": 0.25251608193159725,
+            "n": 600
+          }
+        },
+        "niah_native": {
+          "1024": {
+            "needle_bpb": 0.07162112012489136,
+            "exact_match": 1.0
+          },
+          "2048": {
+            "needle_bpb": 0.08940181019107417,
+            "exact_match": 1.0
+          },
+          "4096": {
+            "needle_bpb": 0.06921778869969424,
+            "exact_match": 1.0
+          }
+        },
+        "niah_yarn8k": {
+          "4096": {
+            "needle_bpb": 0.07421390763827895,
+            "exact_match": 1.0
+          },
+          "8192": {
+            "needle_bpb": 0.08321185648326018,
+            "exact_match": 1.0
+          }
+        },
+        "niah_yarn16k": {
+          "8192": {
+            "needle_bpb": 0.0920689630026948,
+            "exact_match": 1.0
+          },
+          "16384": {
+            "needle_bpb": 0.11072174269487274,
+            "exact_match": 1.0
+          }
+        },
+        "ext_macro_raw": 0.35210709064327483,
+        "ext_macro_norm": 0.3514108187134503,
+        "ext_macro_gold_bpb": 1.624258443695694,
+        "ext_macro_margin": -6.550755764371961
+      }
+    ],
+    "rtx4080": {
+      "source": "model_config",
+      "total_params": 4985497088,
+      "active_params": 908633600,
+      "capacity_gib": 12,
+      "w4a16_gib": 2.901941239833832,
+      "kv_32k_gib": 0.54705810546875,
+      "total_32k_gib": 3.448999345302582,
+      "free_32k_gib": 8.551000654697418,
+      "kv_128k_gib": 2.04705810546875,
+      "total_128k_gib": 4.948999345302582,
+      "free_128k_gib": 7.051000654697418
+    }
+  },
+  {
+    "run": "gpt2-xl",
+    "steps": null,
+    "skipped": 0,
+    "valid_tokens": null,
+    "mean_tps": null,
+    "billion_tokens_per_day": null,
+    "mean_mfu": null,
+    "mfu_pct": null,
+    "mean_opt": null,
+    "opt_pct": null,
+    "peak_vram_gib": null,
+    "world_size": null,
+    "wall_hours": null,
+    "gpu_hours": null,
+    "hours_estimated": false,
+    "checkpoints": [
+      {
+        "checkpoint_step": null,
+        "files": [
+          "eval_external_and_val.json"
+        ],
+        "val_overall": 1.3536783113069202,
+        "val_domains": {
+          "code": 1.1043632452537115,
+          "en": 0.7997872362406939,
+          "math": 0.9504529568644559,
+          "synth": 1.5080499557149825,
+          "zh": 2.342879079740302
+        },
+        "ext": {
+          "arc_challenge": {
+            "acc_raw": 0.22833333333333333,
+            "acc_norm": 0.2833333333333333,
+            "gold_bpb": 1.3199985271147474,
+            "margin_bits": -5.226958317057415,
+            "n": 600
+          },
+          "arc_easy": {
+            "acc_raw": 0.5859649122807018,
+            "acc_norm": 0.48947368421052634,
+            "gold_bpb": 1.267142776427993,
+            "margin_bits": 0.3967567724513778,
+            "n": 570
+          },
+          "ceval_zh": {
+            "acc_raw": 0.1875,
+            "acc_norm": 0.22916666666666666,
+            "gold_bpb": 4.218019333659325,
+            "margin_bits": -19.810797488867394,
+            "n": 192
+          },
+          "hellaswag": {
+            "acc_raw": 0.395,
+            "acc_norm": 0.4766666666666667,
+            "gold_bpb": 0.8815255776649673,
+            "margin_bits": -8.080987947040136,
+            "n": 600
+          },
+          "mmlu_val": {
+            "acc_raw": 0.31166666666666665,
+            "acc_norm": 0.28833333333333333,
+            "gold_bpb": 1.5681765664260063,
+            "margin_bits": -6.770632192886745,
+            "n": 600
+          },
+          "sciq": {
+            "acc_raw": 0.6066666666666667,
+            "acc_norm": 0.525,
+            "gold_bpb": 1.7198000707978,
+            "margin_bits": 0.7863616600800422,
+            "n": 600
+          }
+        },
+        "niah_native": {
+          "1024": {
+            "needle_bpb": 2.466833963656384,
+            "exact_match": 0.6666666666666666
+          }
+        },
+        "niah_yarn8k": {},
+        "niah_yarn16k": {},
+        "niah_skipped": {
+          "niah_native": [
+            "2048",
+            "4096",
+            "8192",
+            "16384"
+          ]
+        },
+        "ext_macro_raw": 0.3858552631578947,
+        "ext_macro_norm": 0.38199561403508775,
+        "ext_macro_gold_bpb": 1.8291104753484733,
+        "ext_macro_margin": -6.451042918886711
+      }
+    ],
+    "rtx4080": null
+  },
+  {
+    "run": "pythia-1.4b",
+    "steps": null,
+    "skipped": 0,
+    "valid_tokens": null,
+    "mean_tps": null,
+    "billion_tokens_per_day": null,
+    "mean_mfu": null,
+    "mfu_pct": null,
+    "mean_opt": null,
+    "opt_pct": null,
+    "peak_vram_gib": null,
+    "world_size": null,
+    "wall_hours": null,
+    "gpu_hours": null,
+    "hours_estimated": false,
+    "checkpoints": [
+      {
+        "checkpoint_step": null,
+        "files": [
+          "eval_external_and_val.json"
+        ],
+        "val_overall": 0.9450966362974386,
+        "val_domains": {
+          "code": 0.5735673848146834,
+          "en": 0.7534106749187124,
+          "math": 0.7549279047414981,
+          "synth": 1.0012413477429927,
+          "zh": 1.560027386248186
+        },
+        "ext": {
+          "arc_challenge": {
+            "acc_raw": 0.24166666666666667,
+            "acc_norm": 0.2816666666666667,
+            "gold_bpb": 1.2431829012009796,
+            "margin_bits": -4.988239374682259,
+            "n": 600
+          },
+          "arc_easy": {
+            "acc_raw": 0.6087719298245614,
+            "acc_norm": 0.512280701754386,
+            "gold_bpb": 1.1896111643623815,
+            "margin_bits": 0.6435981603430345,
+            "n": 570
+          },
+          "ceval_zh": {
+            "acc_raw": 0.22395833333333334,
+            "acc_norm": 0.28125,
+            "gold_bpb": 2.8104217784822825,
+            "margin_bits": -13.218071393075201,
+            "n": 192
+          },
+          "hellaswag": {
+            "acc_raw": 0.3983333333333333,
+            "acc_norm": 0.48,
+            "gold_bpb": 0.8764761385666143,
+            "margin_bits": -7.766654378194868,
+            "n": 600
+          },
+          "mmlu_val": {
+            "acc_raw": 0.285,
+            "acc_norm": 0.275,
+            "gold_bpb": 1.489848523855925,
+            "margin_bits": -6.336950971513629,
+            "n": 600
+          },
+          "sciq": {
+            "acc_raw": 0.6783333333333333,
+            "acc_norm": 0.5883333333333334,
+            "gold_bpb": 1.4574368148144239,
+            "margin_bits": 1.715608094606534,
+            "n": 600
+          }
+        },
+        "niah_native": {
+          "1024": {
+            "needle_bpb": 0.9990726516922948,
+            "exact_match": 0.0
+          },
+          "2048": {
+            "needle_bpb": 1.0903832250388372,
+            "exact_match": 0.0
+          }
+        },
+        "niah_yarn8k": {},
+        "niah_yarn16k": {},
+        "niah_skipped": {
+          "niah_native": [
+            "4096",
+            "8192",
+            "16384"
+          ]
+        },
+        "ext_macro_raw": 0.4060105994152046,
+        "ext_macro_norm": 0.4030884502923977,
+        "ext_macro_gold_bpb": 1.5111628868804345,
+        "ext_macro_margin": -4.991784977086065
+      }
+    ],
+    "rtx4080": null
+  },
+  {
+    "run": "pythia-2.8b",
+    "steps": null,
+    "skipped": 0,
+    "valid_tokens": null,
+    "mean_tps": null,
+    "billion_tokens_per_day": null,
+    "mean_mfu": null,
+    "mfu_pct": null,
+    "mean_opt": null,
+    "opt_pct": null,
+    "peak_vram_gib": null,
+    "world_size": null,
+    "wall_hours": null,
+    "gpu_hours": null,
+    "hours_estimated": false,
+    "checkpoints": [
+      {
+        "checkpoint_step": null,
+        "files": [
+          "eval_external_and_val.json"
+        ],
+        "val_overall": 0.894068647161714,
+        "val_domains": {
+          "code": 0.5405972311852862,
+          "en": 0.722679845422608,
+          "math": 0.7156822274932352,
+          "synth": 0.9397696082324165,
+          "zh": 1.4719604686839463
+        },
+        "ext": {
+          "arc_challenge": {
+            "acc_raw": 0.2833333333333333,
+            "acc_norm": 0.33666666666666667,
+            "gold_bpb": 1.1337428745432605,
+            "margin_bits": -4.16837734281739,
+            "n": 600
+          },
+          "arc_easy": {
+            "acc_raw": 0.6263157894736842,
+            "acc_norm": 0.5649122807017544,
+            "gold_bpb": 1.0521939801323985,
+            "margin_bits": 1.267438727953763,
+            "n": 570
+          },
+          "ceval_zh": {
+            "acc_raw": 0.16666666666666666,
+            "acc_norm": 0.234375,
+            "gold_bpb": 2.5783097877611265,
+            "margin_bits": -13.238688366044007,
+            "n": 192
+          },
+          "hellaswag": {
+            "acc_raw": 0.43833333333333335,
+            "acc_norm": 0.5116666666666667,
+            "gold_bpb": 0.8492985134015942,
+            "margin_bits": -6.271783116595458,
+            "n": 600
+          },
+          "mmlu_val": {
+            "acc_raw": 0.28833333333333333,
+            "acc_norm": 0.275,
+            "gold_bpb": 1.385757573384939,
+            "margin_bits": -5.852364751569246,
+            "n": 600
+          },
+          "sciq": {
+            "acc_raw": 0.705,
+            "acc_norm": 0.64,
+            "gold_bpb": 1.3593359686990394,
+            "margin_bits": 2.3017585024200766,
+            "n": 600
+          }
+        },
+        "niah_native": {
+          "1024": {
+            "needle_bpb": 1.2080256252051365,
+            "exact_match": 0.0
+          },
+          "2048": {
+            "needle_bpb": 1.6384864802345358,
+            "exact_match": 0.0
+          }
+        },
+        "niah_yarn8k": {},
+        "niah_yarn16k": {},
+        "niah_skipped": {
+          "niah_native": [
+            "4096",
+            "8192",
+            "16384"
+          ]
+        },
+        "ext_macro_raw": 0.4179970760233918,
+        "ext_macro_norm": 0.4271034356725146,
+        "ext_macro_gold_bpb": 1.3931064496537264,
+        "ext_macro_margin": -4.3270027244420435
+      }
+    ],
+    "rtx4080": null
+  },
+  {
+    "run": "qwen2.5-0.5b",
+    "steps": null,
+    "skipped": 0,
+    "valid_tokens": null,
+    "mean_tps": null,
+    "billion_tokens_per_day": null,
+    "mean_mfu": null,
+    "mfu_pct": null,
+    "mean_opt": null,
+    "opt_pct": null,
+    "peak_vram_gib": null,
+    "world_size": null,
+    "wall_hours": null,
+    "gpu_hours": null,
+    "hours_estimated": false,
+    "checkpoints": [
+      {
+        "checkpoint_step": null,
+        "files": [
+          "eval_external_and_val.json"
+        ],
+        "val_overall": 0.7453613283840307,
+        "val_domains": {
+          "code": 0.5018457047544831,
+          "en": 0.7457180215442749,
+          "math": 0.6355693048710529,
+          "synth": 0.7374583013329816,
+          "zh": 1.0407615702226247
+        },
+        "ext": {
+          "arc_challenge": {
+            "acc_raw": 0.27166666666666667,
+            "acc_norm": 0.32166666666666666,
+            "gold_bpb": 1.1339964854398619,
+            "margin_bits": -4.322422035440071,
+            "n": 600
+          },
+          "arc_easy": {
+            "acc_raw": 0.6456140350877193,
+            "acc_norm": 0.5631578947368421,
+            "gold_bpb": 1.0134189723414302,
+            "margin_bits": 1.331999807835212,
+            "n": 570
+          },
+          "ceval_zh": {
+            "acc_raw": 0.265625,
+            "acc_norm": 0.3177083333333333,
+            "gold_bpb": 1.6522710418766076,
+            "margin_bits": -6.647318422889714,
+            "n": 192
+          },
+          "hellaswag": {
+            "acc_raw": 0.3933333333333333,
+            "acc_norm": 0.46166666666666667,
+            "gold_bpb": 0.9234578324849002,
+            "margin_bits": -8.110761310380015,
+            "n": 600
+          },
+          "mmlu_val": {
+            "acc_raw": 0.305,
+            "acc_norm": 0.31166666666666665,
+            "gold_bpb": 1.364094623733403,
+            "margin_bits": -5.902460203087689,
+            "n": 600
+          },
+          "sciq": {
+            "acc_raw": 0.71,
+            "acc_norm": 0.6233333333333333,
+            "gold_bpb": 1.3282738170451354,
+            "margin_bits": 2.2974355749321353,
+            "n": 600
+          }
+        },
+        "niah_native": {
+          "1024": {
+            "needle_bpb": 0.0827961230004781,
+            "exact_match": 1.0
+          },
+          "2048": {
+            "needle_bpb": 0.05709727304233855,
+            "exact_match": 1.0
+          },
+          "4096": {
+            "needle_bpb": 0.07146660374541243,
+            "exact_match": 1.0
+          },
+          "8192": {
+            "needle_bpb": 0.10902687149590494,
+            "exact_match": 1.0
+          },
+          "16384": {
+            "needle_bpb": 0.07268736920628087,
+            "exact_match": 1.0
+          }
+        },
+        "niah_yarn8k": {},
+        "niah_yarn16k": {},
+        "ext_macro_raw": 0.4318731725146199,
+        "ext_macro_norm": 0.4331999269005848,
+        "ext_macro_gold_bpb": 1.2359187954868898,
+        "ext_macro_margin": -3.5589210981716906
+      }
+    ],
+    "rtx4080": null
+  },
+  {
+    "run": "qwen2.5-1.5b",
+    "steps": null,
+    "skipped": 0,
+    "valid_tokens": null,
+    "mean_tps": null,
+    "billion_tokens_per_day": null,
+    "mean_mfu": null,
+    "mfu_pct": null,
+    "mean_opt": null,
+    "opt_pct": null,
+    "peak_vram_gib": null,
+    "world_size": null,
+    "wall_hours": null,
+    "gpu_hours": null,
+    "hours_estimated": false,
+    "checkpoints": [
+      {
+        "checkpoint_step": null,
+        "files": [
+          "eval_external_and_val.json"
+        ],
+        "val_overall": 0.6548414213771472,
+        "val_domains": {
+          "code": 0.43376819570068503,
+          "en": 0.6627898741191779,
+          "math": 0.5477752640167098,
+          "synth": 0.64374079508318,
+          "zh": 0.9243122684461375
+        },
+        "ext": {
+          "arc_challenge": {
+            "acc_raw": 0.41333333333333333,
+            "acc_norm": 0.4483333333333333,
+            "gold_bpb": 0.9496828173894445,
+            "margin_bits": -2.3291215248368293,
+            "n": 600
+          },
+          "arc_easy": {
+            "acc_raw": 0.7614035087719299,
+            "acc_norm": 0.7210526315789474,
+            "gold_bpb": 0.7956204558410916,
+            "margin_bits": 3.3906115418357556,
+            "n": 570
+          },
+          "ceval_zh": {
+            "acc_raw": 0.3072916666666667,
+            "acc_norm": 0.375,
+            "gold_bpb": 1.447447000016026,
+            "margin_bits": -5.160306287691441,
+            "n": 192
+          },
+          "hellaswag": {
+            "acc_raw": 0.46166666666666667,
+            "acc_norm": 0.56,
+            "gold_bpb": 0.8444826654918891,
+            "margin_bits": -4.992506004539737,
+            "n": 600
+          },
+          "mmlu_val": {
+            "acc_raw": 0.41333333333333333,
+            "acc_norm": 0.4083333333333333,
+            "gold_bpb": 1.2341553606489473,
+            "margin_bits": -4.150094489313193,
+            "n": 600
+          },
+          "sciq": {
+            "acc_raw": 0.7816666666666666,
+            "acc_norm": 0.7566666666666667,
+            "gold_bpb": 1.1002005222593936,
+            "margin_bits": 4.215849333924119,
+            "n": 600
+          }
+        },
+        "niah_native": {
+          "1024": {
+            "needle_bpb": 0.07163551390830271,
+            "exact_match": 1.0
+          },
+          "2048": {
+            "needle_bpb": 0.08239430264542795,
+            "exact_match": 1.0
+          },
+          "4096": {
+            "needle_bpb": 0.0878130891027249,
+            "exact_match": 1.0
+          },
+          "8192": {
+            "needle_bpb": 0.15830244693835246,
+            "exact_match": 1.0
+          },
+          "16384": {
+            "needle_bpb": 0.20230359636915132,
+            "exact_match": 1.0
+          }
+        },
+        "niah_yarn8k": {},
+        "niah_yarn16k": {},
+        "ext_macro_raw": 0.5231158625730994,
+        "ext_macro_norm": 0.5448976608187135,
+        "ext_macro_gold_bpb": 1.0619314702744653,
+        "ext_macro_margin": -1.5042612384368876
+      }
+    ],
+    "rtx4080": null
+  }
+]

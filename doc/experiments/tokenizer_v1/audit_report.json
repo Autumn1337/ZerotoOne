@@ -1,0 +1,281 @@
+{
+  "passed": true,
+  "gate_checks": {
+    "exact_target_vocab_size": true,
+    "exact_expected_special_tokens": true,
+    "vocab_aligned_to_multiple": true,
+    "single_digit_invariance": true,
+    "roundtrip_100_percent": true,
+    "zero_unreachable_special_tokens": true,
+    "zero_unreachable_valid_utf8_tokens": true,
+    "save_reload_golden_parity": true
+  },
+  "fertility": {
+    "domains": {
+      "english": {
+        "domain": "english",
+        "num_samples": 2,
+        "total_chars": 422,
+        "total_utf8_bytes": 422,
+        "total_words": 53,
+        "total_tokens": 78,
+        "bytes_per_token": 5.410256410256411,
+        "chars_per_token": 5.410256410256411,
+        "tokens_per_word": 1.471698113207547,
+        "tokens_per_char": 0.1848341232227488,
+        "raw_byte_token_ratio": 0.08974358974358974
+      },
+      "chinese": {
+        "domain": "chinese",
+        "num_samples": 2,
+        "total_chars": 133,
+        "total_utf8_bytes": 399,
+        "total_words": 133,
+        "total_tokens": 86,
+        "bytes_per_token": 4.6395348837209305,
+        "chars_per_token": 1.5465116279069768,
+        "tokens_per_word": 0.6466165413533834,
+        "tokens_per_char": 0.6466165413533834,
+        "raw_byte_token_ratio": 0.0
+      },
+      "python_code": {
+        "domain": "python_code",
+        "num_samples": 1,
+        "total_chars": 201,
+        "total_utf8_bytes": 201,
+        "total_words": 28,
+        "total_tokens": 69,
+        "bytes_per_token": 2.9130434782608696,
+        "chars_per_token": 2.9130434782608696,
+        "tokens_per_word": 2.4642857142857144,
+        "tokens_per_char": 0.34328358208955223,
+        "raw_byte_token_ratio": 0.2318840579710145
+      },
+      "cpp_code": {
+        "domain": "cpp_code",
+        "num_samples": 1,
+        "total_chars": 108,
+        "total_utf8_bytes": 108,
+        "total_words": 27,
+        "total_tokens": 37,
+        "bytes_per_token": 2.918918918918919,
+        "chars_per_token": 2.918918918918919,
+        "tokens_per_word": 1.3703703703703705,
+        "tokens_per_char": 0.3425925925925926,
+        "raw_byte_token_ratio": 0.10810810810810811
+      },
+      "latex_math": {
+        "domain": "latex_math",
+        "num_samples": 1,
+        "total_chars": 138,
+        "total_utf8_bytes": 138,
+        "total_words": 10,
+        "total_tokens": 55,
+        "bytes_per_token": 2.5090909090909093,
+        "chars_per_token": 2.5090909090909093,
+        "tokens_per_word": 5.5,
+        "tokens_per_char": 0.39855072463768115,
+        "raw_byte_token_ratio": 0.23636363636363636
+      },
+      "json_structured": {
+        "domain": "json_structured",
+        "num_samples": 1,
+        "total_chars": 97,
+        "total_utf8_bytes": 97,
+        "total_words": 10,
+        "total_tokens": 40,
+        "bytes_per_token": 2.425,
+        "chars_per_token": 2.425,
+        "tokens_per_word": 4.0,
+        "tokens_per_char": 0.41237113402061853,
+        "raw_byte_token_ratio": 0.225
+      },
+      "arithmetic": {
+        "domain": "arithmetic",
+        "num_samples": 1,
+        "total_chars": 63,
+        "total_utf8_bytes": 63,
+        "total_words": 11,
+        "total_tokens": 59,
+        "bytes_per_token": 1.0677966101694916,
+        "chars_per_token": 1.0677966101694916,
+        "tokens_per_word": 5.363636363636363,
+        "tokens_per_char": 0.9365079365079365,
+        "raw_byte_token_ratio": 0.9322033898305084
+      },
+      "train_sample": {
+        "domain": "train_sample",
+        "num_samples": 200,
+        "total_chars": 523493,
+        "total_utf8_bytes": 525011,
+        "total_words": 71975,
+        "total_tokens": 137293,
+        "bytes_per_token": 3.8240187045224445,
+        "chars_per_token": 3.8129620592455553,
+        "tokens_per_word": 1.9075095519277527,
+        "tokens_per_char": 0.26226329673940246,
+        "raw_byte_token_ratio": 0.20366661082502385
+      }
+    },
+    "overall": {
+      "domain": "overall",
+      "num_samples": 209,
+      "total_chars": 524655,
+      "total_utf8_bytes": 526439,
+      "total_words": 72247,
+      "total_tokens": 137717,
+      "bytes_per_token": 3.82261449203802,
+      "chars_per_token": 3.8096603905109756,
+      "tokens_per_word": 1.9061967970988414,
+      "tokens_per_char": 0.26249058905375916,
+      "raw_byte_token_ratio": 0.2037947384854448
+    },
+    "warnings": []
+  },
+  "single_digit": {
+    "passed": true,
+    "digits_0_to_9_token_count": 10,
+    "tokens_12345": [
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "tokens_912345": [
+      38,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "tokens_space_12345": [
+      234,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "is_exact_suffix": true,
+    "leading_space_isolated": true,
+    "multi_digit_vocab_violations": []
+  },
+  "roundtrip": {
+    "total_cases": 14,
+    "passed_cases": 14,
+    "pass_rate": 1.0,
+    "failures": []
+  },
+  "glitch_and_frequency": {
+    "vocab_size": 65536,
+    "non_special_vocab_size": 65522,
+    "special_vocab_size": 14,
+    "reachable_valid_utf8_count": 64827,
+    "partial_utf8_byte_token_count": 695,
+    "unreachable_valid_utf8_tokens": [],
+    "unreachable_special_tokens": [],
+    "corpus_total_tokens": 1532265,
+    "low_freq_threshold": 5,
+    "zero_freq_count": 35591,
+    "zero_freq_ratio": 0.5431915997680169,
+    "low_freq_count": 11686,
+    "low_freq_ratio": 0.1783523091480724,
+    "sample_zero_freq_tokens": [
+      [
+        138,
+        "<bytes:c0>"
+      ],
+      [
+        139,
+        "<bytes:c1>"
+      ],
+      [
+        145,
+        "<bytes:c7>"
+      ],
+      [
+        146,
+        "<bytes:c8>"
+      ],
+      [
+        147,
+        "<bytes:c9>"
+      ],
+      [
+        148,
+        "<bytes:ca>"
+      ],
+      [
+        149,
+        "<bytes:cb>"
+      ],
+      [
+        151,
+        "<bytes:cd>"
+      ],
+      [
+        154,
+        "<bytes:d0>"
+      ],
+      [
+        155,
+        "<bytes:d1>"
+      ]
+    ],
+    "most_common_tokens": [
+      [
+        279,
+        " the",
+        30114
+      ],
+      [
+        212,
+        "\n",
+        27280
+      ],
+      [
+        25,
+        ",",
+        22150
+      ],
+      [
+        27,
+        ".",
+        22033
+      ],
+      [
+        234,
+        " ",
+        21623
+      ],
+      [
+        29,
+        "0",
+        20411
+      ],
+      [
+        30,
+        "1",
+        19440
+      ],
+      [
+        317,
+        " to",
+        18074
+      ],
+      [
+        31,
+        "2",
+        15996
+      ],
+      [
+        26,
+        "-",
+        13955
+      ]
+    ]
+  },
+  "golden_sha256": "f55ef700488a58cb324fa041d26c15a8acd392cb36f9f8a5efbc3754cbab86ab"
+}
